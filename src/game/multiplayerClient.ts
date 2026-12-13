@@ -71,7 +71,7 @@ export class MultiplayerClient {
     }
 
     const proto = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-    const url = `${proto}//${window.location.host}/ws`;
+    const url = 'wss://labyrinth-yua.onrender.com/ws';
     const ws = new WebSocket(url);
     this.ws = ws;
 
