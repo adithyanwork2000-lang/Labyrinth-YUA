@@ -457,7 +457,7 @@ export default function App() {
 
   const fetchPublicRooms = useCallback(async () => {
     try {
-      const res = await fetch('/api/rooms');
+          const res = await fetch('https://labyrinth-yua.onrender.com/api/rooms');
       if (res.ok) {
         const data = (await res.json()) as { rooms?: PublicRoomSummary[] };
         if (Array.isArray(data.rooms)) {
